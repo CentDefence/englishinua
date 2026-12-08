@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/diary", "destination": "/diary/index.html" },
+    { "source": "/tests", "destination": "/tests/index.html" }
+  ]
+}
